@@ -11,15 +11,15 @@ Deadline: **2026-12-11 08:00 UTC (13:30 IST)**. Spec: [docs/SPEC.md](docs/SPEC.m
 - [x] `float-demo` run on Aevum 2026-12-10 (deposit → line → underwrite → draw → gasless repay; ceiling 2 → 2.5); hashes in README #deploy
 - [x] /activity rebuilt as a pool-wide Float event feed (draws, repayments, on-time cycles, tx links) #web
 - [x] Inner pages (/credit, /activity, /setup, /docs) in the landing's light palette #web
-- [~] Demo video v2 (~2:42): male AI Studio voice (Arlo), problem / under-the-hood / roadmap cards, real owner clicks through an injected test wallet (lend, underwrite, freeze, gasless repay), rounded-pill captions. Output `../demo-video/out/float-demo.mp4`; script [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md). Upload it and put the link in the README #submit
+- [x] Demo video v2 (~2:42): male AI Studio voice (Arlo), problem / under-the-hood / roadmap cards, real owner clicks through an injected test wallet (lend, underwrite, freeze, gasless repay), rounded-pill captions. Output `../demo-video/out/float-demo.mp4`; script [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md). On YouTube (unlisted): https://youtu.be/G7s0Kaq01cY, linked in the README #submit
 - [ ] Deploy the web app (Vercel, root `web`, `NEXT_PUBLIC_NETWORKS=aevum`) #deploy
 - [ ] Click through the wallet-signed buttons once with a real wallet (deposit, open line, underwrite, repay, freeze) #web
-- [ ] DoraHacks submission #submit
+- [x] DoraHacks submission: [build/53996](https://dorahacks.io/build/53996), Native AI Assistants track, submitted 2026-12-10 (editable until judging) #submit
 - [ ] /docs is still the starter kit's guide (Checkout, challenge rules); rewrite for Float or drop it from the nav #web
 
 ## Next
 - [ ] Upgrade Next.js 16.4.3 (security advisory) #web
-- [ ] Push to a public repo and link the deploy commit in the README #submit
+- [x] Public repo github.com/lazydevpro/float-agent-credit; deploy commit linked in the README #submit
 
 ## Done
 - [x] `Float.sol`: pool (ERC-4626), lines, underwriter approvals, draw, repay, freeze, default #contracts
