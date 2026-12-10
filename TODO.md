@@ -12,7 +12,7 @@ Deadline: **2026-12-11 08:00 UTC (13:30 IST)**. Spec: [docs/SPEC.md](docs/SPEC.m
 - [x] /activity rebuilt as a pool-wide Float event feed (draws, repayments, on-time cycles, tx links) #web
 - [x] Inner pages (/credit, /activity, /setup, /docs) in the landing's light palette #web
 - [x] Demo video v2 (~2:42): male AI Studio voice (Arlo), problem / under-the-hood / roadmap cards, real owner clicks through an injected test wallet (lend, underwrite, freeze, gasless repay), rounded-pill captions. Output `../demo-video/out/float-demo.mp4`; script [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md). On YouTube (unlisted): https://youtu.be/G7s0Kaq01cY, linked in the README #submit
-- [ ] Deploy the web app (Vercel, root `web`, `NEXT_PUBLIC_NETWORKS=aevum`) #deploy
+- [x] Deployed the web app: https://float-agent-credit.vercel.app (Vercel project `float-agent-credit`, root `web`, `NEXT_PUBLIC_NETWORKS=aevum`; `vercel deploy --prod` from repo root, `.vercelignore` keeps keys and contracts out) #deploy
 - [ ] Click through the wallet-signed buttons once with a real wallet (deposit, open line, underwrite, repay, freeze) #web
 - [x] DoraHacks submission: [build/53996](https://dorahacks.io/build/53996), Native AI Assistants track, submitted 2026-12-10 (editable until judging) #submit
 - [ ] /docs is still the starter kit's guide (Checkout, challenge rules); rewrite for Float or drop it from the nav #web

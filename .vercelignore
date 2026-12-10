@@ -1,0 +1,8 @@
+# Keep keys and the contracts out of `vercel deploy` uploads (the web app only needs web/ + packages/).
+.env*
+!.env.example
+**/.env*
+!**/.env.example
+/contracts
+/docs
+/tools

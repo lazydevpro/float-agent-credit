@@ -10,7 +10,7 @@ the [Aevum Builder Challenge #1](https://dorahacks.io/hackathon/qday) on QDay Ae
 
 | | |
 |---|---|
-| Live demo | Run locally: see [Run it locally](#run-it-locally-no-funds-needed) (hosted deploy pending) |
+| Live demo | [float-agent-credit.vercel.app](https://float-agent-credit.vercel.app) (QDay Aevum testnet; or [run it locally](#run-it-locally-no-funds-needed)) |
 | Video | [youtu.be/G7s0Kaq01cY](https://youtu.be/G7s0Kaq01cY) (2:42, every click a real Aevum transaction) |
 | Float pool (Aevum) | [`0xE2029E43BF8C0cD5aAfc69586c9835193Ef9F29a`](https://explorer-test.qday.info/address/0xE2029E43BF8C0cD5aAfc69586c9835193Ef9F29a) (block 5346920) |
 | Source at deploy | [`d759baf`](https://github.com/lazydevpro/float-agent-credit/tree/d759bafa81ab90fc5de09325addd224e12412fb3) |
