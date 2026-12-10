@@ -1,0 +1,5 @@
+Photoscanned plants and rock from Poly Haven (https://polyhaven.com), all CC0 (public domain):
+  moss_01          Rob Tuytel
+  grass_medium_01  Rob Tuytel (photography), Rico Cilliers (modeling)
+  rock_face_03     Dario Barresi (photography), Rico Cilliers (processing)
+Repacked for the web by scripts/build-nature-assets.py (only the meshes the hero uses, diffuse + alpha merged to webp).
